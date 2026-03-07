@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Mobifix Tech Hub</title>
+    <meta name="description" content="View and manage your shopping cart at Mobifix Tech Hub.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="assets/logo/logo.png" alt="Mobifix Tech Hub Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="categories.html" class="dropbtn">Categories</a>
+                        <div class="dropdown-content">
+                            <a href="services.html">Phone Repairs</a>
+                            <a href="shop.html">Products</a>
+                        </div>
+                    </li>
+                    <li><a href="services.html">Services</a></li>
+                    <li class="dropdown">
+                        <a href="shop.html" class="dropbtn">Shop</a>
+                        <div class="dropdown-content">
+                            <a href="shop.html">All Products</a>
+                            <a href="shop.html?category=Smartphones">Smartphones</a>
+                            <a href="shop.html?category=Chargers">Chargers</a>
+                            <a href="shop.html?category=Earphones">Earphones</a>
+                            <a href="shop.html?category=Headphones">Headphones</a>
+                            <a href="shop.html?category=Power Banks">Power Banks</a>
+                            <a href="shop.html?category=Phone Cases">Phone Cases</a>
+                            <a href="shop.html?category=Smart Watches">Smart Watches</a>
+                            <a href="shop.html?category=Gadgets">Gadgets</a>
+                        </div>
+                    </li>
+                    <li><a href="cart.html" class="cart-link"><img src="assets/icons/cart.svg" alt="Cart"><span id="cart-count"></span></a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cart">
+            <div class="container">
+                <h1>Your Shopping Cart</h1>
+                <div id="cart-items">
+                    <!-- Cart items will be loaded here -->
+                </div>
+                <div id="cart-total">
+                    <!-- Total will be displayed here -->
+                </div>
+                <div class="cart-actions">
+                    <a href="shop.html" class="btn secondary">Continue Shopping</a>
+                    <a href="#" id="checkout-btn" class="btn primary">Checkout via WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mobifix Tech Hub</h3>
+                    <p>Your One-Stop Tech Shop</p>
+                    <p>⭐⭐⭐⭐⭐ 5.0 Google Rating</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: +254 727 416 640</p>
+                    <p>WhatsApp: +254 727 416 640</p>
+                    <p>Location: Nairobi CBD, Tom Mboya Street, opposite National Archives, Rural-Urban Building Shop C2</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+                        <a href="#"><img src="assets/icons/twitter.svg" alt="Twitter"></a>
+                        <a href="#"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mobifix Tech Hub. All rights reserved. Developed by JayB</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254727416640" class="whatsapp-float">
+        <img src="assets/icons/whatsapp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

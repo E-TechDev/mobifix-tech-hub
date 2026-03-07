@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobifix Tech Hub - Your One-Stop Tech Shop</title>
+    <meta name="description" content="Professional phone repairs, smartphone sales, accessories, and gadgets in Nairobi CBD. Fast, affordable, and reliable tech services.">
+    <meta name="keywords" content="phone repair Nairobi, smartphone sales, accessories, gadgets, electronics, Mobifix Tech Hub">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="assets/logo/logo.png" alt="Mobifix Tech Hub Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="categories.html" class="dropbtn">Categories</a>
+                        <div class="dropdown-content">
+                            <a href="services.html">Phone Repairs</a>
+                            <a href="shop.html">Products</a>
+                        </div>
+                    </li>
+                    <li><a href="services.html">Services</a></li>
+                    <li class="dropdown">
+                        <a href="shop.html" class="dropbtn">Shop</a>
+                        <div class="dropdown-content">
+                            <a href="shop.html">All Products</a>
+                            <a href="shop.html?category=Smartphones">Smartphones</a>
+                            <a href="shop.html?category=Chargers">Chargers</a>
+                            <a href="shop.html?category=Earphones">Earphones</a>
+                            <a href="shop.html?category=Headphones">Headphones</a>
+                            <a href="shop.html?category=Power Banks">Power Banks</a>
+                            <a href="shop.html?category=Phone Cases">Phone Cases</a>
+                            <a href="shop.html?category=Smart Watches">Smart Watches</a>
+                            <a href="shop.html?category=Gadgets">Gadgets</a>
+                        </div>
+                    </li>
+                    <li><a href="cart.html" class="cart-link"><img src="assets/icons/cart.svg" alt="Cart"><span id="cart-count"></span></a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Mobifix Tech Hub</h1>
+                <p>Your One-Stop Tech Shop for Repairs, Sales, and Accessories</p>
+                <div class="hero-buttons">
+                    <a href="shop.html" class="btn primary">Shop Now</a>
+                    <a href="services.html" class="btn secondary">Book Repair</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <div class="container">
+                <h2>Why Choose Mobifix Tech Hub?</h2>
+                <div class="highlight-grid">
+                    <div class="highlight-card">
+                        <img src="assets/icons/fast-repair.svg" alt="Fast Repairs Icon">
+                        <h3>Fast Repairs</h3>
+                        <p>Quick turnaround on all phone repairs</p>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="assets/icons/affordable.svg" alt="Affordable Prices Icon">
+                        <h3>Affordable Prices</h3>
+                        <p>Competitive pricing on all services</p>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="assets/icons/genuine.svg" alt="Genuine Accessories Icon">
+                        <h3>Genuine Accessories</h3>
+                        <p>Authentic parts and accessories</p>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="assets/icons/professional.svg" alt="Professional Technicians Icon">
+                        <h3>Professional Technicians</h3>
+                        <p>Expert repair services</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-services">
+            <div class="container">
+                <h2>Featured Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Screen Replacement</h3>
+                        <p>High-quality screen repairs for all devices</p>
+                        <p class="price">From KSh 2,000</p>
+                        <a href="services.html" class="btn small">View Details</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>Battery Replacement</h3>
+                        <p>Reliable battery replacements</p>
+                        <p class="price">From KSh 1,500</p>
+                        <a href="services.html" class="btn small">View Details</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>Charging Port Repair</h3>
+                        <p>Fix charging issues quickly</p>
+                        <p class="price">From KSh 1,000</p>
+                        <a href="services.html" class="btn small">View Details</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>Phone Unlocking</h3>
+                        <p>Unlock your device safely</p>
+                        <p class="price">From KSh 500</p>
+                        <a href="services.html" class="btn small">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="container">
+                <h2>Featured Products</h2>
+                <div class="products-grid" id="featured-products">
+                    <!-- Products will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="container">
+                <h2>Customer Reviews</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Excellent service! My phone was repaired quickly and professionally."</p>
+                        <cite>- John Doe</cite>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Great prices and genuine accessories. Highly recommended!"</p>
+                        <cite>- Jane Smith</cite>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Fast repairs and friendly staff. Will definitely come back."</p>
+                        <cite>- Mike Johnson</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="location">
+            <div class="container">
+                <h2>Our Location</h2>
+                <p>Nairobi CBD, Tom Mboya Street, opposite National Archives, Rural-Urban Building Shop C2</p>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.819917708!2d36.821946!3d-1.283253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d4e6b1b1b1%3A0x1b1b1b1b1b1b1b1b!2sTom%20Mboya%20Street%2C%20Nairobi%2C%20Kenya!5e0!3m2!1sen!2sus!4v1634567890123!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2>Ready to Get Started?</h2>
+                <div class="cta-buttons">
+                    <a href="tel:+254727416640" class="btn primary">Call Now</a>
+                    <a href="https://wa.me/254727416640" class="btn secondary">WhatsApp</a>
+                    <a href="shop.html" class="btn outline">Shop Products</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mobifix Tech Hub</h3>
+                    <p>Your One-Stop Tech Shop</p>
+                    <p>⭐⭐⭐⭐⭐ 5.0 Google Rating</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Phone: +254 727 416 640</p>
+                    <p>WhatsApp: +254 727 416 640</p>
+                    <p>Location: Nairobi CBD, Tom Mboya Street, opposite National Archives, Rural-Urban Building Shop C2</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+                        <a href="#"><img src="assets/icons/twitter.svg" alt="Twitter"></a>
+                        <a href="#"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mobifix Tech Hub. All rights reserved. Developed by JayB</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254727416640" class="whatsapp-float">
+        <img src="assets/icons/whatsapp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="js/script.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
