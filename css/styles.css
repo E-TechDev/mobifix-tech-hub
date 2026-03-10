@@ -215,6 +215,125 @@ body {
     flex-wrap: wrap;
 }
 
+/* Slideshow Section */
+.slideshow-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.slideshow-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    height: 500px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    animation: fade 1s;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.slide.fade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-prev, .slide-next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s ease;
+    border-radius: 3px;
+    user-select: none;
+    z-index: 10;
+}
+
+.slide-next {
+    right: 0;
+}
+
+.slide-prev {
+    left: 0;
+}
+
+.slide-prev:hover, .slide-next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.slide-dots {
+    text-align: center;
+    padding: 30px 0 0 0;
+}
+
+.dot {
+    cursor: pointer;
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #007bff;
+}
+
+.slideshow-action {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.slideshow-action .btn {
+    padding: 14px 40px;
+    font-size: 16px;
+}
+
 /* Highlights */
 .highlights {
     padding: 80px 0;
@@ -715,6 +834,15 @@ footer {
     .hero-buttons {
         flex-direction: column;
         align-items: center;
+    }
+
+    .slideshow-container {
+        height: 300px;
+    }
+
+    .slide-prev, .slide-next {
+        padding: 12px;
+        font-size: 16px;
     }
 
     .highlight-grid, .services-grid, .products-grid, .categories-grid, .reviews-grid {

@@ -1,5 +1,8 @@
 // General script for all pages
 
+let slideIndex = 1;
+let slideTimer;
+
 document.addEventListener('DOMContentLoaded', () => {
     // Mobile menu toggle
     const hamburger = document.querySelector('.hamburger');
@@ -9,6 +12,13 @@ document.addEventListener('DOMContentLoaded', () => {
         hamburger.addEventListener('click', () => {
             navMenu.classList.toggle('active');
         });
+    }
+
+    // Initialize slideshow on home page
+    if (document.querySelector('.slideshow-container')) {
+        showSlides(slideIndex);
+        startSlideshow();
+        initializeSocialEmbeds();
     }
 
     // Load featured products on home page
@@ -133,6 +143,102 @@ document.addEventListener('DOMContentLoaded', () => {
         imageObserver.observe(img);
     });
 });
+
+// Slideshow Functions
+function showSlides(n) {
+    const slides = document.getElementsByClassName('slide');
+    const dots = document.getElementsByClassName('dot');
+    
+    if (slides.length === 0) return;
+    
+    if (n > slides.length) {
+        slideIndex = 1;
+    }
+    if (n < 1) {
+        slideIndex = slides.length;
+    }
+    
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove('fade');
+    }
+    for (let i = 0; i < dots.length; i++) {
+        dots[i].classList.remove('active');
+    }
+    
+    if (slides[slideIndex - 1]) {
+        slides[slideIndex - 1].classList.add('fade');
+    }
+    if (dots[slideIndex - 1]) {
+        dots[slideIndex - 1].classList.add('active');
+    }
+}
+
+function changeSlide(n) {
+    clearTimeout(slideTimer);
+    showSlides(slideIndex += n);
+    startSlideshow();
+}
+
+function currentSlide(n) {
+    clearTimeout(slideTimer);
+    showSlides(slideIndex = n);
+    startSlideshow();
+}
+
+function startSlideshow() {
+    slideTimer = setTimeout(() => {
+        slideIndex++;
+        showSlides(slideIndex);
+        startSlideshow();
+    }, 10000); // Change slide every 10 seconds
+}
+
+// Social Media Embed Functions
+function initializeSocialEmbeds() {
+    const embeds = document.querySelectorAll('.social-embed');
+    
+    embeds.forEach(embed => {
+        const platform = embed.dataset.platform;
+        const url = embed.dataset.url;
+        
+        if (platform && url) {
+            generateEmbed(embed, platform, url);
+        }
+    });
+}
+
+function generateEmbed(container, platform, url) {
+    let embedHTML = '';
+    
+    switch(platform.toLowerCase()) {
+        case 'tiktok':
+            embedHTML = `<iframe src="https://www.tiktok.com/embed/${url}" width="100%" height="500" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+            break;
+            
+        case 'instagram':
+            // For Instagram, we need the full post URL
+            const fullUrl = url.startsWith('http') ? url : `https://www.instagram.com/p/${url}/`;
+            embedHTML = `
+                <blockquote class="instagram-media" data-instgrm-permalink="${fullUrl}" data-instgrm-version="14" style="max-width:100%; width:100%; height:500px;">
+                    <div style="padding:16px;">
+                        <a href="${fullUrl}" target="_blank">View this post on Instagram</a>
+                    </div>
+                </blockquote>
+                <script async src="https://www.instagram.com/embed.js"></script>
+            `;
+            break;
+            
+        case 'youtube':
+            // For YouTube, URL should be the video ID
+            embedHTML = `<iframe width="100%" height="500" src="https://www.youtube.com/embed/${url}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+            break;
+            
+        default:
+            embedHTML = `<p>Unsupported platform: ${platform}</p>`;
+    }
+    
+    container.innerHTML = embedHTML;
+}
 
 // Function to handle URL parameters for category filtering
 function getUrlParameter(name) {

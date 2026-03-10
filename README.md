@@ -105,6 +105,63 @@ Edit `js/products.js` and add new objects to the `products` array:
 
 Edit `services.html` to add or modify repair services.
 
+### Social Media Slideshow
+
+The homepage features a dynamic slideshow with social media embeds. You can easily switch between TikTok, Instagram, and YouTube videos by changing simple data attributes in `index.html`.
+
+#### Supported Platforms
+
+- **TikTok**: Video ID (numbers after `/embed/` in URL)
+- **Instagram**: Full post URL or post ID
+- **YouTube**: Video ID (part after `v=` in URL)
+
+#### How to Switch Platforms
+
+1. **Locate the social embed div** in `index.html`:
+   ```html
+   <div class="slide fade social-embed" data-platform="tiktok" data-url="7578938682212633864">
+   ```
+
+2. **Change the platform** by updating the `data-platform` attribute:
+   - `data-platform="tiktok"` (current)
+   - `data-platform="instagram"`
+   - `data-platform="youtube"`
+
+3. **Update the URL/ID** in the `data-url` attribute:
+
+   **For TikTok:**
+   ```html
+   data-platform="tiktok" data-url="VIDEO_ID_HERE"
+   ```
+
+   **For Instagram:**
+   ```html
+   data-platform="instagram" data-url="https://www.instagram.com/p/POST_ID/"
+   ```
+   or just the post ID:
+   ```html
+   data-platform="instagram" data-url="POST_ID"
+   ```
+
+   **For YouTube:**
+   ```html
+   data-platform="youtube" data-url="VIDEO_ID_HERE"
+   ```
+
+#### Examples
+
+**Switch to Instagram:**
+```html
+<div class="slide fade social-embed" data-platform="instagram" data-url="https://www.instagram.com/p/CxYzAbCdEf/">
+```
+
+**Switch to YouTube:**
+```html
+<div class="slide fade social-embed" data-platform="youtube" data-url="dQw4w9WgXcQ">
+```
+
+The JavaScript automatically generates the correct embed code for each platform - no HTML structure changes needed!
+
 ### Styling Changes
 
 Modify `css/styles.css` to change colors, fonts, or layout.
